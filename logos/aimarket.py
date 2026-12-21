@@ -94,6 +94,11 @@ def build_protocol(app_state: Any, cfg: Any) -> Protocol:
                     "LOGOS output rather than a report about the caller."
                 ),
                 price_per_call_usd=0.0,
+                representative_queries=[
+                    "how healthy is the AIMarket federation",
+                    "how many hubs and capabilities are live",
+                    "federation summary with open findings",
+                ],
                 input_schema={"type": "object", "properties": {}, "additionalProperties": False},
                 output_schema=_OUTPUT_SCHEMA,
                 handler=summary,
