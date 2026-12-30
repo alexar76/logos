@@ -9,13 +9,13 @@
 <!-- aicom-readme-badges -->
 <p align="center">
   <a href="https://github.com/alexar76/logos/actions/workflows/ci.yml"><img src="https://github.com/alexar76/logos/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
-  <a href="https://alexar76.github.io/logos/"><img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/landing.svg" alt="Landing" /></a>
-  <img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/tests.svg" alt="76 tests passed" />
-  <img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/python.svg" alt="Python >=3.11" />
-  <img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/docker.svg" alt="Docker ready" />
-  <img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/postgres.svg" alt="SQLite / Postgres" />
-  <img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/i18n.svg" alt="5 languages" />
-  <a href="https://github.com/alexar76/logos/blob/main/LICENSE"><img src="https://raw.githubusercontent.com/alexar76/logos/refs/heads/main/docs/badges/license.svg" alt="License: MIT" /></a>
+  <a href="https://logos.modelmarket.dev/landing/"><img src="docs/badges/landing.svg" alt="Landing" /></a>
+  <img src="docs/badges/tests.svg" alt="103 tests passed" />
+  <img src="docs/badges/python.svg" alt="Python >=3.11" />
+  <img src="docs/badges/docker.svg" alt="Docker ready" />
+  <img src="docs/badges/postgres.svg" alt="SQLite / Postgres" />
+  <img src="docs/badges/i18n.svg" alt="5 languages" />
+  <a href="https://github.com/alexar76/logos/blob/main/LICENSE"><img src="docs/badges/license.svg" alt="License: MIT" /></a>
 </p>
 <!-- /aicom-readme-badges -->
 

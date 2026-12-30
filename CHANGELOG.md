@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-27
+
+### Added
+
+- `logos.federation.summary` publishes sample requests (`representative_queries`) in the v2 manifest.
+
+### Changed
+
+- Requires `aimarket-oracle-core>=0.6.5`, the first release that accepts them. The old floor, `>=0.2`, let an older one
+  stay installed, and next to it the manifest and `/.well-known/ai-market.json` answer 500.
+
 ## [0.2.2] - 2026-10-28
 
 ### Security
